@@ -1,0 +1,13 @@
+# Dependency Directories
+/frontend/node_modules
+/backend/node_modules
+
+# Frontend Build and Temporary Files
+/frontend/dist
+
+# Sensitive Backend Files (CRITICAL for Database/JWT keys)
+/backend/.env
+
+# Editor/OS Files
+.DS_Store
+.vscode

@@ -1,0 +1,59 @@
+/* frontend/src/index.css */
+
+/* Import Bootstrap styles first (if not already done in main.jsx) */
+/* @import 'bootstrap/dist/css/bootstrap.min.css'; */
+
+:root {
+  /* Define a new, warmer primary color (e.g., a food/delivery service color) */
+  --bs-primary: #FF5722; /* Deep Orange / Red-Orange */
+  --bs-secondary: #4A4A4A; /* Dark Grey */
+  --bs-light: #F7F7F7; /* Off-White Background */
+  --bs-success: #4CAF50; 
+  --bs-danger: #F44336;
+  --bs-font-sans-serif: 'Poppins', sans-serif; /* A modern font */
+}
+
+/* Apply a light background and custom font to the entire body */
+body {
+  background-color: var(--bs-light) !important;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Ensure all text uses the new font */
+* {
+  font-family: var(--bs-font-sans-serif);
+}
+
+/* Make buttons use slightly rounded corners */
+.btn {
+  border-radius: 25px; 
+  font-weight: 500;
+  padding: 8px 20px;
+}
+
+/* Style the main application container */
+main {
+  padding: 2rem 0;
+}
+
+/* Add subtle shadow/lift to cards for depth */
+.card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  border: none;
+}
+.restaurant-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px); /* Lift the card slightly */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+.restaurant-title {
+    font-size: 1.1rem;
+    color: var(--bs-secondary);
+    height: 2.5rem; 
+    overflow: hidden;
+}
